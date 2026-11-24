@@ -1,0 +1,6 @@
+services:
+  stalwart-mail-server:
+    image: stalwartlabs/mail-server:v0.11
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
