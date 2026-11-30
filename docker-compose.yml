@@ -1,6 +1,18 @@
 services:
   stalwart-mail-server:
     image: stalwartlabs/mail-server:v0.11
+    init: true
     restart: unless-stopped
     environment:
       TZ: Asia/Shanghai
+    ports:
+      - "10031:8080"
+      - "10443:443"
+      - "2525:25"
+      - "2587:587"
+      - "2465:465"
+      - "2143:143"
+      - "2993:993"
+      - "4190:4190"
+    volumes:
+      - ./stalwart:/opt/stalwart-mail
