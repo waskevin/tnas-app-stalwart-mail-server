@@ -1,6 +1,6 @@
 # Stalwart Mail Server for TerraMaster TOS
 
-用于 TerraMaster TOS 的容器应用说明与发布准备材料。
+Stalwart Mail Server 是集成 JMAP、IMAP、POP3、SMTP 和 Web 管理界面的自托管邮件服务器。
 
 ## 应用信息
 
@@ -14,10 +14,7 @@
 docker run -d --name stalwart-mail-server --restart unless-stopped -e TZ=Asia/Shanghai stalwartlabs/mail-server:v0.11
 ```
 
-请按上游文档配置持久化目录和端口；仓库不包含密码、令牌或私钥。
+官方 Docker 镜像使用 Web 管理端口 8080、HTTPS 443、SMTP 25/587/465、IMAP 143/993 和 ManageSieve 4190，并将配置与数据保存到 `/opt/stalwart-mail`。本 TOS 包将这些端口映射到非保留宿主端口（Web 10031、HTTPS 10443、SMTP 2525/2587/2465、IMAP 2143/2993），并持久化整个目录。
 
 ## 状态
 
-- 本地说明材料已准备。
-- TerraMaster 审核：未提交。
-- 本仓库仅用于应用说明与打包准备。
