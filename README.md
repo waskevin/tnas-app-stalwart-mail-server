@@ -16,8 +16,6 @@ docker run -d --name stalwart-mail-server --restart unless-stopped -e TZ=Asia/Sh
 
 官方 Docker 镜像使用 Web 管理端口 8080、HTTPS 443、SMTP 25/587/465、IMAP 143/993 和 ManageSieve 4190，并将配置与数据保存到 `/opt/stalwart-mail`。本 TOS 包将这些端口映射到非保留宿主端口（Web 10031、HTTPS 10443、SMTP 2525/2587/2465、IMAP 2143/2993），并持久化整个目录。
 
-## 状态
-
 ## 应用简介
 
 本文档说明本应用在 TerraMaster TOS 上的部署与使用方式；具体功能以应用本身及上游项目文档为准。
